@@ -1,0 +1,508 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>NHAM EY | Authentic Khmer Cuisine & Traditional Recipes</title>
+    <meta name="title" content="NHAM EY | Authentic Khmer Cuisine" />
+    <meta
+      name="description"
+      content="Enjoy authentic Khmer dishes like Fish Amok and Beef Lok Lak made with traditional recipes and fresh ingredients. Experience the taste of Cambodia at NHAM EY."
+    />
+    <meta
+      name="keywords"
+      content="Khmer food, Cambodian restaurant, NHAM EY, Fish Amok, Phnom Penh food, traditional Khmer recipes"
+    />
+    <meta name="author" content="Seyha" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://yourdomain.com/" />
+    <meta property="og:title" content="NHAM EY | Authentic Khmer Cuisine" />
+    <meta
+      property="og:description"
+      content="Enjoy authentic Khmer dishes made with traditional recipes and fresh ingredients."
+    />
+    <meta property="og:image" content="./asset/image/amok.png" />
+
+    <link rel="icon" type="image/png" href="./asset/image/icons-no-bg.png" />
+    <link rel="apple-touch-icon" href="./asset/image/icons-no-bg.png" />
+
+    <link href="./output.css" rel="stylesheet" />
+    <link rel="stylesheet" href="./asset/style/design.css" />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Moul&family=Kantumruy+Pro:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body class="bg-[var(--bg)] min-h-screen">
+    <header class="bg-white sticky top-0 z-50 shadow-sm">
+      <div
+        class="h-10 flex items-center justify-center bg-indigo-600 px-4 text-sm font-medium text-white"
+      >
+        Get free delivery on orders over $100
+      </div>
+      <nav class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div
+          class="flex h-16 items-center justify-between border-b border-gray-200"
+        >
+          <div class="flex items-center">
+            <a href="./index.html" class="flex items-center gap-2">
+              <img
+                src="./asset/image/icons-no-bg.png"
+                alt="Logo"
+                class="h-10 w-auto"
+              />
+              <span
+                class="text-2xl font-bold tracking-tighter hidden sm:block"
+                style="font-family: var(--english); color: var(--primary)"
+                >NHAM <span style="color: var(--secondary)">EY</span></span
+              >
+            </a>
+          </div>
+
+          <div class="hidden lg:flex space-x-8">
+            <a
+              href="./menu.html"
+              class="text-sm font-bold text-[var(--secondary)] border-b-2 border-[var(--secondary)]"
+              >MENU</a
+            >
+            <a
+              href="./cart.html"
+              class="text-sm font-bold text-gray-700 hover:text-[var(--secondary)] transition-colors"
+              >HISTORY</a
+            >
+            <a
+              href="./about.html"
+              class="text-sm font-bold text-gray-700 hover:text-[var(--secondary)] transition-colors"
+              >ABOUT US</a
+            >
+            <a
+              href="./contact.html"
+              class="text-sm font-bold text-gray-700 hover:text-[var(--secondary)] transition-colors"
+              >CONTACT</a
+            >
+          </div>
+
+          <div class="flex items-center gap-4">
+            <button class="text-gray-400 hover:text-gray-500">
+              <i class="fa-solid fa-magnifying-glass text-lg"></i>
+            </button>
+            <a
+              href="#"
+              class="flex items-center text-gray-400 hover:text-gray-500"
+            >
+              <i class="fa-solid fa-cart-shopping text-lg"></i>
+              <span class="ml-2 text-sm font-medium text-gray-700">0</span>
+            </a>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <section class="py-16 text-center">
+      <h2 class="text-5xl font-bold mb-4" style="color: var(--primary)">
+        Our Culinary Treasures
+      </h2>
+      <p class="font-khmer text-2xl" style="color: var(--secondary)">
+        បញ្ជីមុខម្ហូបប្រចាំហាង
+      </p>
+    </section>
+
+    <div
+      class="flex justify-center gap-4 md:gap-8 mb-12 px-4 overflow-x-auto pb-4"
+    >
+      <button
+        class="px-6 py-2 rounded-full border border-[var(--primary)] text-white text-sm font-bold transition-all shadow-md"
+        style="background-color: var(--primary)"
+      >
+        All Dishes
+      </button>
+      <button
+        class="px-6 py-2 rounded-full border border-[var(--secondary)] text-[var(--secondary)] text-sm font-bold hover:bg-[var(--secondary)] hover:text-white transition-all"
+      >
+        Main Course
+      </button>
+      <button
+        class="px-6 py-2 rounded-full border border-[var(--secondary)] text-[var(--secondary)] text-sm font-bold hover:bg-[var(--secondary)] hover:text-white transition-all"
+      >
+        Soups
+      </button>
+      <button
+        class="px-6 py-2 rounded-full border border-[var(--secondary)] text-[var(--secondary)] text-sm font-bold hover:bg-[var(--secondary)] hover:text-white transition-all"
+      >
+        Desserts
+      </button>
+    </div>
+
+    <main
+      class="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10 pb-20"
+    >
+      <div
+        class="bg-white rounded-2xl overflow-hidden shadow-md group hover:shadow-xl transition-shadow duration-300"
+      >
+        <div class="h-64 overflow-hidden relative">
+          <img
+            src="./asset/image/amok.png"
+            alt="Fish Amok"
+            class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
+          />
+          <div
+            class="absolute top-4 right-4 bg-white px-3 py-1 rounded-lg font-bold shadow-sm"
+            style="color: var(--primary)"
+          >
+            $8.50
+          </div>
+        </div>
+        <div class="p-6">
+          <div class="flex justify-between items-baseline mb-2">
+            <h3 class="text-xl font-bold text-gray-800">Fish Amok</h3>
+            <span class="font-khmer text-lg" style="color: var(--secondary)"
+              >អាម៉ុកត្រី</span
+            >
+          </div>
+          <p class="text-sm text-gray-500 leading-relaxed min-h-[60px]">
+            Traditional steamed curried fish in banana leaf with rich coconut
+            cream and kroeung spice paste.
+          </p>
+          <button
+            class="mt-6 w-full py-2 rounded-lg border border-[var(--primary)] text-[var(--primary)] font-bold text-xs hover:bg-[var(--primary)] hover:text-white transition-all uppercase tracking-widest"
+          >
+            Add to Order
+          </button>
+        </div>
+      </div>
+
+      <div
+        class="bg-white rounded-2xl overflow-hidden shadow-md group hover:shadow-xl transition-shadow duration-300"
+      >
+        <div class="h-64 overflow-hidden relative">
+          <img
+            src="./asset/image/loklak.png"
+            alt="Beef Lok Lak"
+            class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
+          />
+          <div
+            class="absolute top-4 right-4 bg-white px-3 py-1 rounded-lg font-bold shadow-sm"
+            style="color: var(--primary)"
+          >
+            $9.50
+          </div>
+        </div>
+        <div class="p-6">
+          <div class="flex justify-between items-baseline mb-2">
+            <h3 class="text-xl font-bold text-gray-800">Beef Lok Lak</h3>
+            <span class="font-khmer text-lg" style="color: var(--secondary)"
+              >ឡុកឡាក់សាច់គោ</span
+            >
+          </div>
+          <p class="text-sm text-gray-500 leading-relaxed min-h-[60px]">
+            Stir-fried marinated beef served with fresh tomatoes, crisp lettuce, onions, and a signature lime-pepper dipping sauce.
+          </p>
+          <button
+            class="mt-6 w-full py-2 rounded-lg border border-[var(--primary)] text-[var(--primary)] font-bold text-xs hover:bg-[var(--primary)] hover:text-white transition-all uppercase tracking-widest"
+          >
+            Add to Order
+          </button>
+        </div>
+      </div>
+
+      <div
+        class="bg-white rounded-2xl overflow-hidden shadow-md group hover:shadow-xl transition-shadow duration-300"
+      >
+        <div class="h-64 overflow-hidden relative">
+          <img
+            src="./asset/image/nom-banh-chok.png"
+            alt="Nom Banh Chok"
+            class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
+          />
+          <div
+            class="absolute top-4 right-4 bg-white px-3 py-1 rounded-lg font-bold shadow-sm"
+            style="color: var(--primary)"
+          >
+            $5.00
+          </div>
+        </div>
+        <div class="p-6">
+          <div class="flex justify-between items-baseline mb-2">
+            <h3 class="text-xl font-bold text-gray-800">Nom Banh Chok</h3>
+            <span class="font-khmer text-lg" style="color: var(--secondary)"
+              >នំបញ្ចុក</span
+            >
+          </div>
+          <p class="text-sm text-gray-500 leading-relaxed min-h-[60px]">
+            Fresh rice noodles topped with a fragrant fish-based green curry gravy made from lemongrass, turmeric, and kaffir lime.
+          </p>
+          <button
+            class="mt-6 w-full py-2 rounded-lg border border-[var(--primary)] text-[var(--primary)] font-bold text-xs hover:bg-[var(--primary)] hover:text-white transition-all uppercase tracking-widest"
+          >
+            Add to Order
+          </button>
+        </div>
+      </div>
+
+      <div
+        class="bg-white rounded-2xl overflow-hidden shadow-md group hover:shadow-xl transition-shadow duration-300"
+      >
+        <div class="h-64 overflow-hidden relative">
+          <img
+            src="./asset/image/bai-sach-chrouk.png"
+            alt="Bai Sach Chrouk"
+            class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
+          />
+          <div
+            class="absolute top-4 right-4 bg-white px-3 py-1 rounded-lg font-bold shadow-sm"
+            style="color: var(--primary)"
+          >
+            $4.50
+          </div>
+        </div>
+        <div class="p-6">
+          <div class="flex justify-between items-baseline mb-2">
+            <h3 class="text-xl font-bold text-gray-800">Pork & Rice</h3>
+            <span class="font-khmer text-lg" style="color: var(--secondary)"
+              >បាយសាច់ជ្រូក</span
+            >
+          </div>
+          <p class="text-sm text-gray-500 leading-relaxed min-h-[60px]">
+            Thinly sliced pork marinated in coconut milk and garlic, slowly grilled and served over broken rice with pickled vegetables.
+          </p>
+          <button
+            class="mt-6 w-full py-2 rounded-lg border border-[var(--primary)] text-[var(--primary)] font-bold text-xs hover:bg-[var(--primary)] hover:text-white transition-all uppercase tracking-widest"
+          >
+            Add to Order
+          </button>
+        </div>
+      </div>
+
+      <div
+        class="bg-white rounded-2xl overflow-hidden shadow-md group hover:shadow-xl transition-shadow duration-300"
+      >
+        <div class="h-64 overflow-hidden relative">
+          <img
+            src="./asset/image/machu-kreung.png"
+            alt="Samlor Machu Kreung"
+            class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
+          />
+          <div
+            class="absolute top-4 right-4 bg-white px-3 py-1 rounded-lg font-bold shadow-sm"
+            style="color: var(--primary)"
+          >
+            $7.50
+          </div>
+        </div>
+        <div class="p-6">
+          <div class="flex justify-between items-baseline mb-2">
+            <h3 class="text-xl font-bold text-gray-800">Sour Lemongrass Soup</h3>
+            <span class="font-khmer text-lg" style="color: var(--secondary)"
+              >សម្លម្ជូរគ្រឿង</span
+            >
+          </div>
+          <p class="text-sm text-gray-500 leading-relaxed min-h-[60px]">
+            A tangy and aromatic soup made with beef, water spinach, morning glory, and authentic Khmer kroeung paste.
+          </p>
+          <button
+            class="mt-6 w-full py-2 rounded-lg border border-[var(--primary)] text-[var(--primary)] font-bold text-xs hover:bg-[var(--primary)] hover:text-white transition-all uppercase tracking-widest"
+          >
+            Add to Order
+          </button>
+        </div>
+      </div>
+
+      <div
+        class="bg-white rounded-2xl overflow-hidden shadow-md group hover:shadow-xl transition-shadow duration-300"
+      >
+        <div class="h-64 overflow-hidden relative">
+          <img
+            src="./asset/image/chek-ktis.png"
+            alt="Chek Ktis"
+            class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
+          />
+          <div
+            class="absolute top-4 right-4 bg-white px-3 py-1 rounded-lg font-bold shadow-sm"
+            style="color: var(--primary)"
+          >
+            $3.50
+          </div>
+        </div>
+        <div class="p-6">
+          <div class="flex justify-between items-baseline mb-2">
+            <h3 class="text-xl font-bold text-gray-800">Banana Tapioca</h3>
+            <span class="font-khmer text-lg" style="color: var(--secondary)"
+              >ចេកខ្ទិះ</span
+            >
+          </div>
+          <p class="text-sm text-gray-500 leading-relaxed min-h-[60px]">
+            A sweet, comforting dessert of warm sago pearls and sliced bananas simmered in rich, sweet coconut milk.
+          </p>
+          <button
+            class="mt-6 w-full py-2 rounded-lg border border-[var(--primary)] text-[var(--primary)] font-bold text-xs hover:bg-[var(--primary)] hover:text-white transition-all uppercase tracking-widest"
+          >
+            Add to Order
+          </button>
+        </div>
+      </div>
+    </main>
+
+    <footer
+      class="relative pt-20 pb-10 px-6 md:px-12 border-t-2"
+      style="background-color: var(--bg); border-color: var(--secondary)"
+    >
+      <div class="max-w-7xl mx-auto">
+        <div
+          class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-16"
+        >
+          <div class="flex flex-col gap-6">
+            <h2
+              class="text-4xl font-bold tracking-tighter"
+              style="font-family: var(--english); color: var(--primary)"
+            >
+              NHAM <span style="color: var(--secondary)">EY</span>
+            </h2>
+            <p
+              class="text-sm leading-relaxed text-gray-600"
+              style="font-family: var(--khmer)"
+            >
+              នាំមកជូននូវរសជាតិខ្មែរពិតៗ ជាមួយគ្រឿងផ្សំស្រស់ៗ
+              និងរូបមន្តបែបបុរាណដែលត្រូវបានថែរក្សាយ៉ាងយកចិត្តទុកដាក់បំផុត។
+            </p>
+            <div class="flex gap-4">
+              <a
+                href="#"
+                class="w-10 h-10 rounded-full border flex items-center justify-center transition-all hover:bg-[var(--primary)] hover:text-white"
+                style="border-color: var(--primary); color: var(--primary)"
+              >
+                <i class="fa-brands fa-facebook-f text-sm"></i>
+              </a>
+              <a
+                href="#"
+                class="w-10 h-10 rounded-full border flex items-center justify-center transition-all hover:bg-[var(--primary)] hover:text-white"
+                style="border-color: var(--primary); color: var(--primary)"
+              >
+                <i class="fa-brands fa-instagram text-base"></i>
+              </a>
+              <a
+                href="#"
+                class="w-10 h-10 rounded-full border flex items-center justify-center transition-all hover:bg-[var(--primary)] hover:text-white"
+                style="border-color: var(--primary); color: var(--primary)"
+              >
+                <i class="fa-brands fa-telegram text-base"></i>
+              </a>
+            </div>
+          </div>
+
+          <div>
+            <h4
+              class="text-lg font-bold mb-6 uppercase tracking-[0.2em]"
+              style="font-family: var(--english); color: var(--primary)"
+            >
+              Explore
+            </h4>
+            <ul
+              class="space-y-4 text-sm text-gray-700"
+              style="font-family: var(--english)"
+            >
+              <li>
+                <a
+                  href="#"
+                  class="hover:text-[var(--secondary)] transition-colors font-medium"
+                  >Our Menu</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#"
+                  class="hover:text-[var(--secondary)] transition-colors font-medium"
+                  >Chef's Special</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#"
+                  class="hover:text-[var(--secondary)] transition-colors font-medium"
+                  >Locations</a
+                >
+              </li>
+            </ul>
+          </div>
+
+          <div>
+            <h4
+              class="text-lg font-bold mb-6 uppercase tracking-[0.2em]"
+              style="font-family: var(--english); color: var(--primary)"
+            >
+              Contact
+            </h4>
+            <ul class="space-y-5 text-sm text-gray-700">
+              <li class="flex items-start gap-3">
+                <span style="color: var(--secondary)">
+                  <i class="fa-solid fa-location-dot mt-1"></i>
+                </span>
+                <span style="font-family: var(--khmer)"
+                  >ភ្នំពេញ, ប្រទេសកម្ពុជា</span
+                >
+              </li>
+              <li class="flex items-center gap-3">
+                <span style="color: var(--secondary)">
+                  <i class="fa-solid fa-phone"></i>
+                </span>
+                <span>+855 12 345 678</span>
+              </li>
+              <li class="flex items-center gap-3">
+                <span style="color: var(--secondary)">
+                  <i class="fa-solid fa-envelope"></i>
+                </span>
+                <span>hello@nhamey.com</span>
+              </li>
+            </ul>
+          </div>
+
+          <div>
+            <h4
+              class="text-lg font-bold mb-6 uppercase tracking-[0.2em]"
+              style="font-family: var(--english); color: var(--primary)"
+            >
+              Newsletter
+            </h4>
+            <div class="flex flex-col gap-3">
+              <input
+                type="email"
+                placeholder="Email Address"
+                class="bg-white border rounded-md px-4 py-3 text-sm focus:ring-1 focus:ring-[var(--secondary)] outline-none"
+                style="border-color: var(--secondary)"
+              />
+              <button
+                class="w-full py-3 rounded-md text-white font-bold text-xs tracking-widest shadow-md transition-all hover:shadow-lg active:scale-95"
+                style="
+                  background-color: var(--primary);
+                  font-family: var(--english);
+                "
+              >
+                SUBSCRIBE
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div
+          class="pt-8 border-t flex flex-col md:flex-row justify-between items-center gap-4 text-[10px] uppercase tracking-widest text-gray-400"
+          style="border-color: var(--secondary)"
+        >
+          <p>&copy; 2026 NHAM EY. Authentic Khmer Taste.</p>
+          <div class="flex gap-8">
+            <a href="#" class="hover:text-[var(--primary)] transition-colors"
+              >Privacy Policy</a
+            >
+            <a href="#" class="hover:text-[var(--primary)] transition-colors"
+              >Terms of Use</a
+            >
+          </div>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
